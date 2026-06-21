@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    background-color: #210d00; /* other choice - 210d00 */
+    color: #D7CDCC;
+}
+
+.heading {
+    height: 15vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* background-color: #0D3B66; */
+}
+
+.winnerMsg {
+    height: 10vh;
+    text-align: center;
+    font-size: 3.5rem;
+}
+
+.divForContainer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    height: 60vh;
+    width: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 3vmin;
+}
+
+.tiles {
+    height: 17vmin;
+    width: 17vmin;
+    background-color: rgb(129, 244, 149);
+    justify-content: center;
+    align-items: center;
+    border-radius: 1rem;
+    border: none;
+    box-shadow: 0 0 1.2rem rgb(129, 244, 149, 0.8);
+    font-size: 8vmin;
+    font-weight: 550;
+}
+
+.tileO {
+    height: 17vmin;
+    width: 17vmin;
+    background-color: rgb(129, 244, 149);
+    justify-content: center;
+    align-items: center;
+    border-radius: 1rem;
+    border: none;
+    box-shadow: 0 0 1.2rem rgb(129, 244, 149, 0.8);
+    font-size: 8vmin;
+    color: #210d00;
+    font-weight: 550;
+}
+
+.tileX {
+    height: 17vmin;
+    width: 17vmin;
+    background-color: rgb(129, 244, 149);
+    justify-content: center;
+    align-items: center;
+    border-radius: 1rem;
+    border: none;
+    box-shadow: 0 0 1.2rem rgb(129, 244, 149, 0.8);
+    font-size: 8vmin;
+    color: #0D3B66;
+    font-weight: 550;
+}
+
+.resetBtnDiv {
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 1vmin;
+}
+
+.resetBtn {
+    height: 5vmin;
+    width: 15vmin;
+    font-size: 1.2rem;
+    color: #210d00;
+    background-color: #F7B32B;
+    font-weight: bolder;
+    border-radius: 1rem;
+}
+
+.hide {
+    display: none;
+}
+
+footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
